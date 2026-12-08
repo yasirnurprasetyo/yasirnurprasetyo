@@ -66,15 +66,13 @@ I enjoy combining technical knowledge with analytical thinking to transform busi
 
 <div align="center">
 
-<img width="49%"
-src="https://github-readme-stats.vercel.app/api?username=yasirnurprasetyo&show_icons=true&theme=tokyonight&hide_border=true&cache_seconds=86400"
-alt="GitHub Stats" />
+<p>
+  <i>Tracking my development journey and coding activity.</i>
+</p>
 
-<img width="49%"
-src="https://github-readme-stats.vercel.app/api/top-langs/?username=yasirnurprasetyo&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=86400"
-alt="Top Languages" />
+<img width="49%" src="./profile/stats.svg" alt="GitHub Statistics" />
 
-<br/>
+<img width="49%" src="./profile/top-langs.svg" alt="Top Languages" />
 
 <img width="70%" src="https://streak-stats.demolab.com?user=yasirnurprasetyo&theme=tokyonight&hide_border=true" />
 
