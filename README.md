@@ -70,13 +70,14 @@ I enjoy combining technical knowledge with analytical thinking to transform busi
   <i>Tracking my development journey and coding activity.</i>
 </p>
 
-<img width="49%" src="./profile/stats.svg" alt="GitHub Statistics" />
+<p align="center">
+  <img align="top" width="49%" src="./profile/stats.svg" alt="GitHub Statistics" />
+  <img align="top" width="49%" src="./profile/top-langs.svg" alt="Top Languages" />
+</p>
 
-<img width="49%" src="./profile/top-langs.svg" alt="Top Languages" />
-
-<br>
-
-<img width="70%" src="https://streak-stats.demolab.com?user=yasirnurprasetyo&theme=tokyonight&hide_border=true" />
+<p align="center">
+  <img width="70%" src="https://streak-stats.demolab.com?user=yasirnurprasetyo&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
+</p>
 
 </div>
 
