@@ -74,6 +74,8 @@ I enjoy combining technical knowledge with analytical thinking to transform busi
 
 <img width="49%" src="./profile/top-langs.svg" alt="Top Languages" />
 
+<br>
+
 <img width="70%" src="https://streak-stats.demolab.com?user=yasirnurprasetyo&theme=tokyonight&hide_border=true" />
 
 </div>
