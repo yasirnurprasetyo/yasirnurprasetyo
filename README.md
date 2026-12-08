@@ -1,29 +1,18 @@
 
-<!--
-  GitHub Profile README
-  Username: yasirnurprasetyo
--->
-
 <div align="center">
 
 # 👋 Hey, I'm Yasir!
 
 ### `Software Developer` · `Business Analyst` · `Tech Enthusiast`
 
-<p>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Turning+Ideas+Into+Digital+Solutions;Building+Systems+That+Solve+Problems;Code+%E2%80%A2+Analyze+%E2%80%A2+Innovate;Always+Learning%2C+Always+Building" alt="Typing SVG" />
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Turning+Ideas+Into+Digital+Solutions;Building+Systems+That+Solve+Problems;Code+%E2%80%A2+Analyze+%E2%80%A2+Innovate;Always+Learning%2C+Always+Building" />
 
-<p>
-  <img src="https://img.shields.io/badge/Focus-Software%20Development-38BDF8?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
-  <img src="https://img.shields.io/badge/Role-Business%20Analysis-A78BFA?style=for-the-badge&logo=chartdotjs&logoColor=white" />
-</p>
+<img src="https://img.shields.io/badge/Focus-Software%20Development-38BDF8?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
+<img src="https://img.shields.io/badge/Role-Business%20Analysis-A78BFA?style=for-the-badge&logo=chartdotjs&logoColor=white" />
 
-<p>
-  <a href="https://github.com/yasirnurprasetyo">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
+<a href="https://github.com/yasirnurprasetyo">
+<img src="https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
 </div>
 
@@ -41,7 +30,7 @@ I enjoy combining technical knowledge with analytical thinking to transform busi
 - 🧠 Passionate about problem-solving and continuous learning
 - 🚀 Always exploring new technologies and better ways to build things
 
-> **My philosophy:** Great software is not just about writing code. It's about solving the right problems.
+> Great software is not just about writing code. It's about solving the right problems.
 
 ---
 
@@ -49,52 +38,27 @@ I enjoy combining technical knowledge with analytical thinking to transform busi
 
 ### 💻 Programming & Development
 
-<p>
-  <img src="https://skillicons.dev/icons?i=php,js,python,html,css" />
-</p>
+<img src="https://skillicons.dev/icons?i=php,js,python,html,css" />
 
 ### 🗄️ Database & Version Control
 
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql,git,github" />
-</p>
+<img src="https://skillicons.dev/icons?i=mysql,git,github" />
 
 ### 🛠️ Development Environment
 
-<p>
-  <img src="https://skillicons.dev/icons?i=vscode,linux,bash" />
-</p>
+<img src="https://skillicons.dev/icons?i=vscode,linux,bash" />
 
 ---
 
 ## 🧩 What I Do
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 👨‍💻 Software Development
-
-- Application Development
-- Web Development
-- Database Management
-- System Integration
-- Software Problem Solving
-
-</td>
-<td width="50%" valign="top">
-
-### 📊 Business Analysis
-
-- Requirement Analysis
-- Business Process Analysis
-- System Documentation
-- Workflow Optimization
-- Functional Specification
-
-</td>
-</tr>
-</table>
+| Software Development 💻 | Business Analysis 📊 |
+|---|---|
+| Application Development | Requirement Analysis |
+| Web Development | Business Process Analysis |
+| Database Management | System Documentation |
+| System Integration | Workflow Optimization |
+| Software Problem Solving | Functional Specification |
 
 ---
 
@@ -131,7 +95,7 @@ I enjoy combining technical knowledge with analytical thinking to transform busi
 I'm always open to learning, sharing ideas, and collaborating on interesting projects.
 
 <a href="https://github.com/yasirnurprasetyo">
-  <img src="https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
 <br/><br/>
