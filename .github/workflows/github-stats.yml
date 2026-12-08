@@ -24,7 +24,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
-          options: username=yasirnurprasetyo&show_icons=true&theme=tokyonight&hide_border=true
+          options: username=yasirnurprasetyo&custom_title=GitHub%20Statistics&card_width=467&show_icons=true&theme=tokyonight&hide_border=true
           path: profile/stats.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
@@ -32,7 +32,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
-          options: username=yasirnurprasetyo&layout=compact&langs_count=6&theme=tokyonight&hide_border=true
+          options: username=yasirnurprasetyo&layout=compact&langs_count=6&card_width=467&theme=tokyonight&hide_border=true
           path: profile/top-langs.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 

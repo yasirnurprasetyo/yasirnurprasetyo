@@ -71,8 +71,8 @@ I enjoy combining technical knowledge with analytical thinking to transform busi
 </p>
 
 <p align="center">
-  <img align="top" width="49%" src="./profile/stats.svg" alt="GitHub Statistics" />
-  <img align="top" width="49%" src="./profile/top-langs.svg" alt="Top Languages" />
+  <img align="top" width="49%" height="195" src="./profile/stats.svg" alt="GitHub Statistics" />
+  <img align="top" width="49%" height="195" src="./profile/top-langs.svg" alt="Top Languages" />
 </p>
 
 <p align="center">
