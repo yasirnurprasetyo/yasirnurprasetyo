@@ -1,7 +1,7 @@
 
 <!--
   GitHub Profile README
-  Username: yasirkiky
+  Username: yasirnurprasetyo
 -->
 
 <div align="center">
@@ -20,7 +20,7 @@
 </p>
 
 <p>
-  <a href="https://github.com/yasirkiky">
+  <a href="https://github.com/yasirnurprasetyo">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
@@ -102,13 +102,13 @@ I enjoy combining technical knowledge with analytical thinking to transform busi
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=yasirkiky&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=yasirnurprasetyo&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yasirkiky&layout=compact&theme=tokyonight&hide_border=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yasirnurprasetyo&layout=compact&theme=tokyonight&hide_border=true" />
 
 <br/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=yasirkiky&theme=tokyonight&hide_border=true" />
+<img width="70%" src="https://streak-stats.demolab.com?user=yasirnurprasetyo&theme=tokyonight&hide_border=true" />
 
 </div>
 
@@ -118,7 +118,7 @@ I enjoy combining technical knowledge with analytical thinking to transform busi
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/yasirkiky/yasirkiky/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" />
+<img src="https://raw.githubusercontent.com/yasirnurprasetyo/yasirnurprasetyo/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" />
 
 </div>
 
@@ -130,7 +130,7 @@ I enjoy combining technical knowledge with analytical thinking to transform busi
 
 I'm always open to learning, sharing ideas, and collaborating on interesting projects.
 
-<a href="https://github.com/yasirkiky">
+<a href="https://github.com/yasirnurprasetyo">
   <img src="https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
