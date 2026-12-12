@@ -71,8 +71,8 @@ I enjoy combining technical knowledge with analytical thinking to transform busi
 </p>
 
 <p align="center">
-  <img align="top" width="49%" height="195" src="./profile/stats.svg" alt="GitHub Statistics" />
-  <img align="top" width="49%" height="195" src="./profile/top-langs.svg" alt="Top Languages" />
+  <img align="top" width="49%" src="https://github-readme-stats.vercel.app/api?username=yasirnurprasetyo&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Statistics" />
+  <img align="top" width="49%" src="https://github-readme-stats.vercel.app/api/top-langs?username=yasirnurprasetyo&layout=compact&langs_count=6&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </p>
 
 <p align="center">
